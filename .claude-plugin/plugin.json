@@ -1,6 +1,5 @@
 {
   "name": "Finance-Super-Expert",
   "version": "1.0.0",
-  "description": "Unified finance super expert plugin for Claude Code, Gemini, Antigravity, and Codex.",
   "skills": "./skills/"
 }

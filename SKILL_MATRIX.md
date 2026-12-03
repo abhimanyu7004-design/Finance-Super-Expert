@@ -191,7 +191,7 @@ Total bundled skills: **111**
 | Skill | Upstream Source | Summary |
 |---|---|---|
 | [`cs-financial-analyst`](./skills/cs-financial-analyst/SKILL.md) | `alirezarezvani/claude-skills` | Financial Analyst agent for DCF valuation, financial modeling, budgeting, forecasting, and SaaS metrics (ARR, MRR, churn, CAC, LTV, NRR). Orchestrates financ... |
-| [`finance-expert`](./skills/finance-expert/SKILL.md) | `unified-orchestrator` | Master finance orchestrator routing investment analysis, DCF valuation, budget vs actual analysis, equity research, and decision-making workflows across all ... |
+| [`finance-expert`](./skills/finance-expert/SKILL.md) | `unified-orchestrator` | Master finance orchestrator across all 110+ skills. |
 | [`finance-skills`](./skills/finance-skills/SKILL.md) | `alirezarezvani/claude-skills` | Pick the right finance skill: ratios, DCF, forecasts (financial-analyst), ARR, churn, CAC, LTV (saas-metrics-coach), month-end-close. Use whenever a finance ... |
 | [`financial-health`](./skills/financial-health/SKILL.md) | `alirezarezvani/claude-skills` | Run financial ratio analysis, DCF valuation, budget variance analysis, and rolling forecasts. Usage: /financial-health <ratios\|dcf\|budget\|forecast> <data.... |
 

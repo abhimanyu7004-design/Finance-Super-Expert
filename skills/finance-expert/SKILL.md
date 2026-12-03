@@ -17,20 +17,6 @@ Unites four complementary finance skill suites into one decision-making system:
 4. **News, Sentiment & Forecasting** (`RKiding/Awesome-finance-skills` / AlphaEar)
 
 ## Core Intent Routing
-
-### 1. Investment Analysis
-- **Public Equity:** `company-valuation` (live `yfinance` DCF + comps + SOTP) + `stock-analysis` (24-sector forensic diligence) + `alphaear-sentiment` + `estimate-analysis` -> `ic-memo`.
-- **Business CapEx / Hiring / Build-vs-Buy:** `business-investment-advisor` (ROI, Payback, NPV, IRR) + `cfo-review`.
-- **Private Equity / Syndication / Credit:** `passive-deal-screener` or `deal-screening` + `dd-checklist` + `returns-analysis` + `lbo-model`.
-
-### 2. DCF Valuation
-- **Live Public Ticker:** `company-valuation` (5-yr FCFF DCF + comps + SOTP + 5x5 sensitivity + Bull/Base/Bear).
-- **JSON / CLI Deterministic Python:** `financial-analyst` (`scripts/dcf_valuation.py`).
-- **Institutional Excel Workbook (`.xlsx`):** `dcf-model` + `audit-xls`.
-
-### 3. Budget vs Actual / Variance Analysis
-- **Quantitative Breakdown:** `financial-analyst` (`scripts/budget_variance_analyzer.py`) + `month-end-close` (`scripts/flux_analyzer.py`, `scripts/reconciliation_matcher.py`) or `gl-recon`.
-- **Narrative & Rolling Forecast:** `variance-commentary` + `financial-analyst` (`scripts/forecast_builder.py`).
-
-## 5-Stage Decision Pipeline
-`Data & Signals` -> `Accounting & Variance Control` -> `Valuation & Modeling` -> `Forensic & Risk Challenge` -> `Executive Decision Memo`
+1. **Investment Analysis:** Public equity (`company-valuation` + `stock-analysis` + `alphaear-sentiment` -> `ic-memo`), Business CapEx (`business-investment-advisor` + `cfo-review`), Private deals (`passive-deal-screener` or `deal-screening` + `dd-checklist` + `returns-analysis`).
+2. **DCF Valuation:** Live ticker (`company-valuation`), JSON/CLI Python (`financial-analyst` `scripts/dcf_valuation.py`), Institutional Excel (`.xlsx`) (`dcf-model` + `audit-xls`).
+3. **Budget vs Actual Analysis:** `financial-analyst` (`scripts/budget_variance_analyzer.py`) + `variance-commentary` + `month-end-close` (`scripts/flux_analyzer.py`) + `scripts/forecast_builder.py`.
